@@ -3,7 +3,7 @@
 A modern Airbnb clone scaffold project built with **Next.js**, **TypeScript**, **TailwindCSS**, and **ESLint**.
 
 ## 🚀 Project Goals
-This project sets up the foundation for building a scalable property listing page.  
+This project sets up the foundation or early stages for building a scalable property listing page.  
 It includes reusable components, organized folder structure, and best practices for modern web apps.
 
 ## 📂 Folder Structure
